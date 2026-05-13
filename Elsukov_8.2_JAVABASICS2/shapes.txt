@@ -1,0 +1,11 @@
+Circle 5
+Square 4
+Rectangle 3 6
+Circle -2
+Square 0
+Rectangle 2 -5
+Triangle 3 4 5
+Circle ABC
+Square 7
+Rectangle 4 8
+Circle 10

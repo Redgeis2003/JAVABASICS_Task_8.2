@@ -1,0 +1,6 @@
+Rodion Yelsukov|23|Male
+Valya Chuprina|22|Female
+Mikhail Aksenovich|21|Male
+Sonya Krostileva|19|Female
+Victor Milto|22|Male
+Alexandra Popova|23|Female
